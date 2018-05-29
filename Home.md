@@ -1,0 +1,2 @@
+Aplicativo destinado a inclusão e alteração de dados dos produtos do sistema de vendas implantado no Mercadinho e Panificadora Lírio. 
+Condições de uso: Acesso a rede local do estabelecimento e câmera do dispositivo.
